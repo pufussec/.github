@@ -10,6 +10,11 @@ It works with Roblox (Luau), FiveM, RedM, Garry's Mod and MTA:SA.
 |---|---|
 | [luau-security-guide](https://github.com/pufussec/luau-security-guide) | How scripts get leaked, cracked and abused, and what to do about it. Useful with or without Pufus. |
 | [luau-leakcheck](https://github.com/pufussec/luau-leakcheck) | Finds webhooks, tokens and keys in your scripts before you release them. |
+| [remote-guard](https://github.com/pufussec/remote-guard) | Checks RemoteEvent arguments and limits calls, for Roblox. |
+| [fivem-event-guard](https://github.com/pufussec/fivem-event-guard) | The same idea for FiveM server events. |
+| [fivem-anti-vpn](https://github.com/pufussec/fivem-anti-vpn) | Stops VPNs and proxies when a player joins. |
+| [discord-webhook-relay](https://github.com/pufussec/discord-webhook-relay) | Keeps your webhook out of your script, with a Cloudflare Worker. |
+| [luau-minify](https://github.com/pufussec/luau-minify) | Makes scripts smaller without changing what they do. |
 | [deploy-action](https://github.com/pufussec/deploy-action) | GitHub Action that sends your scripts to Pufus on every push. |
 | [pufus-examples](https://github.com/pufussec/pufus-examples) | Small working examples for the API and for scripts hosted on Pufus. |
 
