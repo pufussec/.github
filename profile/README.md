@@ -9,6 +9,7 @@ It works with Roblox (Luau), FiveM, RedM, Garry's Mod and MTA:SA.
 | Repository | What it does |
 |---|---|
 | [luau-security-guide](https://github.com/pufussec/luau-security-guide) | How scripts get leaked, cracked and abused, and what to do about it. Useful with or without Pufus. |
+| [roblox-obfuscator](https://github.com/pufussec/roblox-obfuscator) | Obfuscates Roblox Lua and Luau scripts from the command line, with the Pufus API. |
 | [luau-leakcheck](https://github.com/pufussec/luau-leakcheck) | Finds webhooks, tokens and keys in your scripts before you release them. |
 | [remote-guard](https://github.com/pufussec/remote-guard) | Checks RemoteEvent arguments and limits calls, for Roblox. |
 | [fivem-event-guard](https://github.com/pufussec/fivem-event-guard) | The same idea for FiveM server events. |
